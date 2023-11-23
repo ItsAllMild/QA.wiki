@@ -41,6 +41,44 @@ Ex: call="a"
 If you cannot use this command, go to the "Custom Services" tab, and run commands, create, or edit commands manually.
 > **Search Source: "Custom Service" (Tab)**
 ***
+## Math Commands
+### Math\<Add\>
+Adds two numbers then prints the results.
+Ex: Math\<Add\>=2:4
+
+Output: 6
+
+_The char ':' is a number separator._
+### Math\<Subtract\>
+Subtracts two numbers then prints the results.
+Ex: Math\<Subtract\>=2:4
+
+Output: 2
+
+_The char ':' is a number separator._
+### Math\<Multiply\>
+Multiplies two numbers then prints the results.
+Ex: Math\<Multiply\>=2:4
+
+Output: 8
+
+_The char ':' is a number separator._
+### Math\<Divide\>
+Divides two numbers then prints the results.
+Ex: Math\<Add\>=2:4
+
+Output: 2
+
+_The char ':' is a number separator._
+### Math\<EvenNumber?\>
+
+> This command member has a issue. View the issue [here](https://github.com/ItsAllMild/QA/issues/1).
+
+Returns true if the given number is even, otherwise returns false is the given number is odd or has a decimal.
+Ex: Math\<EvenNumber\>=4
+
+Output: true
+***
 ## Modifiers
 ### openAdvanced
 **openAdvanced** is a modifier to advance explanation to any errors that occurs in the command line.
