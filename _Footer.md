@@ -1,1 +1,1 @@
-a
+CURRENT VERSION = "VersionDemoBuild1"
