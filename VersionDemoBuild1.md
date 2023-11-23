@@ -1,6 +1,6 @@
 # VersionDemoBuild1
 
-## Built-in Variables
+## Built-in Variables/Values
 ### true
 ### false
 ### n
@@ -20,6 +20,7 @@ Ex: startURL=https://youtube.com
 > **_Deprecated_**
 
 ### ConnectToPort()
+Connects to an available port then returns data of that port.
 > **_Deprecated_**
 
 ### print=""
@@ -39,6 +40,16 @@ Ex: call="a"
 
 If you cannot use this command, go to the "Custom Services" tab, and run commands, create, or edit commands manually.
 > **Search Source: "Custom Service" (Tab)**
+***
+## Modifiers
+### openAdvanced
+**openAdvanced** is a modifier to advance explanation to any errors that occurs in the command line.
+This modifier goes after the command line.
 
-
+### mute
+**mute** is a modifier to mute any errors that occurs in the command line and rather turn them into a success process.
+This modifier goes after the command line.
+***
+## Issues
+> #1 - https://github.com/ItsAllMild/QA/issues/1
 ***
