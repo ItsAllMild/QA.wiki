@@ -109,6 +109,9 @@ This modifier goes after the command line.
 ### mute
 **mute** is a modifier to mute any errors that occurs in the command line and rather turn them into a success process.
 This modifier goes after the command line.
+
+### $
+This symbol is a comment. Anything behind this symbol will get ignored.
 ***
 ## Delegate Data
 `driveLocation=n`
