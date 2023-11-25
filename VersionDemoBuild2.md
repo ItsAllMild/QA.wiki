@@ -7,8 +7,8 @@
 **n** is simply a value that represents nothing.
 
 ## Normal Commands
-### setPermission()
-You can use setPermission() to set a controls permission.
+### setPermission(target -> string)=(value -> bool?)
+Sets the permission (**`value`**) of **`target`**.
 
 Ex: setPermission(AppClose)=n
 The variable that goes after the equal sign is the permission to set the target to (AppClose).
@@ -80,6 +80,26 @@ Returns true if the given number is even, otherwise returns false is the given n
 Ex: Math\<EvenNumber\>=4
 
 Output: true
+
+### OpenCalculator()
+> 🔒: Uses Program Files. (MyDriver:\Program Files)
+
+Opens the calculator app you use in windows normally.
+
+### OpenProgramFile()
+> 🔒: Uses Program Files. (MyDriver:\Program Files)
+
+Opens the Program Files that your computer uses within the contents of that folder.
+
+***
+## Add-ons
+### YouTube (Add-on)
+### YouTube\<Open\>
+Opens YouTube Quickly.
+
+### YouTube\<Search\>=(content -> string)
+Searches for the given **`content`**.
+
 ***
 ## Modifiers
 ### openAdvanced
