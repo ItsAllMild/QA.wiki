@@ -17,7 +17,7 @@ You can use this command to start a url.
 
 Ex: startURL=https://youtube.com
 ### setValue()=n
-> **_Deprecated_**
+
 
 ### ConnectToPort()
 Connects to an available port then returns data of that port.
