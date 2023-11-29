@@ -114,7 +114,8 @@ This modifier goes after the command line.
 This symbol is a comment. Anything behind this symbol will get ignored.
 ***
 ## Delegate Data
-`driveLocation=n`
+`driveLocation=n` $ Tells the application where your primary driver is located/named.
+`absoluteVersion=VersionDemoBuild2` $ Tells the application what version this application is in. This should NOT be edited.
 ***
 ## Issues
 > None
