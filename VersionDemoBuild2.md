@@ -1,5 +1,4 @@
 # VersionDemoBuild2
-> Every content in this page is subject to change in the future.
 ## Built-in Variables/Values
 ### true
 ### false
